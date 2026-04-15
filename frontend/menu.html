@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Menu</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1 class="title">🍽️ Our Menu</h1>
+
+<!-- SEARCH -->
+<div class="search-box">
+  <input type="text" id="searchInput" placeholder="🔍 Search food...">
+</div>
+
+<!-- FILTER -->
+<div class="filters">
+  <button onclick="filterMenu('All')">All</button>
+  <button onclick="filterMenu('Main Course')">Main</button>
+  <button onclick="filterMenu('Starters')">Starters</button>
+  <button onclick="filterMenu('Snacks')">Snacks</button>
+  <button onclick="filterMenu('Desserts')">Desserts</button>
+  <button onclick="filterMenu('Drinks')">Drinks</button>
+</div>
+
+<!-- CART -->
+<div class="cart">
+  🛒 Cart: <span id="cartCount">0</span> items | ₹<span id="cartTotal">0</span>
+</div>
+
+<!-- MENU -->
+<div id="menu" class="menu-container"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

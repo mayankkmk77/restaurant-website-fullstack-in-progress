@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Book Table</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <h2>🍔 Foodies</h2>
+  <div>
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="reservation.html">Book Table</a>
+  </div>
+</nav>
+
+<div class="form-container">
+  <h1>📅 Book Your Table</h1>
+
+  <form id="reservationForm">
+    <input type="text" placeholder="Your Name" id="name" required>
+    <input type="email" placeholder="Your Email" id="email" required>
+    <input type="date" id="date" required>
+    <input type="time" id="time" required>
+    <input type="number" placeholder="Guests" id="guests" required>
+
+    <button type="submit">Reserve Now 🍽️</button>
+  </form>
+</div>
+
+<script src="script.js"></script>
+
+<button onclick="bookTable()">Book Table</button>
+</body>
+</html>
